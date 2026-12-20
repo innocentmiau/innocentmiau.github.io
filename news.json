@@ -1,5 +1,89 @@
 [
   {
+    "date": "2026-12-20",
+    "type": "release",
+    "title": "MiHordeSprites 0.1.0",
+    "description": "Animates a top down 2D crowd from one manager, picking idle, walk or run for each body from how fast it is really moving and playing spawn, attack and death clips. Connects MiHordeTraffic to MiSpritesAnimation and requires both.",
+    "tags": [
+      "Unity",
+      "Crowd AI"
+    ],
+    "link": "https://github.com/innocentmiau/MiHordeSprites",
+    "linkLabel": "View on GitHub"
+  },
+  {
+    "date": "2026-12-20",
+    "type": "release",
+    "title": "MiSpritesAnimation 0.1.0",
+    "description": "Bakes 2D sprite animations into one atlas and plays them in a shader on normal SpriteRenderers in URP, so looping sprites need no Animator and no per frame CPU work. The baker window takes sprites, sheets, clips, controllers and prefabs, and lets you reorder frames, hold them for longer and place animation events on them.",
+    "tags": [
+      "Unity",
+      "Editor tool"
+    ],
+    "link": "https://github.com/innocentmiau/MiSpritesAnimation",
+    "linkLabel": "View on GitHub"
+  },
+  {
+    "date": "2026-11-22",
+    "type": "release",
+    "title": "MiHordeTraffic 0.8.1",
+    "description": "Fixes the check on play reporting errors about a missing driver, mover and separation system in scenes that have no horde at all. It now only runs when the scene has at least one of the package's components.",
+    "tags": [
+      "Unity",
+      "Crowd AI"
+    ],
+    "link": "https://github.com/innocentmiau/MiHordeTraffic",
+    "linkLabel": "View on GitHub"
+  },
+  {
+    "date": "2026-11-21",
+    "type": "release",
+    "title": "MiHordeTraffic 0.8.0",
+    "description": "Adds top down 2D support, with the same routing, congestion, separation and obstacles running on the XY plane. The ground is read from 2D colliders and tilemaps, or from a NavMeshPlus navmesh for projects that already have one.",
+    "tags": [
+      "Unity",
+      "Crowd AI"
+    ],
+    "link": "https://github.com/innocentmiau/MiHordeTraffic",
+    "linkLabel": "View on GitHub"
+  },
+  {
+    "date": "2026-11-08",
+    "type": "release",
+    "title": "MiLocalization 1.1.0",
+    "description": "Adds placeholder values that survive a language change, a fallback to the default locale for text that is not translated yet, and CSV import for the semicolon and tab separated files Excel saves in most European languages. Also fixes entering Play mode with domain reload turned off, and key names that generated a class that did not compile.",
+    "tags": [
+      "Unity",
+      "Localization"
+    ],
+    "link": "https://github.com/innocentmiau/MiLocalization",
+    "linkLabel": "View on GitHub"
+  },
+  {
+    "date": "2026-11-04",
+    "type": "release",
+    "title": "Miautify Mobile 0.3.2",
+    "description": "A music player for Android that plays a folder of mp3 files, with albums, artists and folders to browse, background playback, and a shuffle that keeps recently heard songs for last. This version shows the song in the status bar on Samsung phones and brings back the playback notification when the phone has stopped showing it.",
+    "tags": [
+      "Android",
+      "Music player"
+    ],
+    "link": "https://github.com/innocentmiau/MiautifyMobile",
+    "linkLabel": "View on GitHub"
+  },
+  {
+    "date": "2026-09-13",
+    "type": "release",
+    "title": "MiVertexAnimation 1.7.0",
+    "description": "Adds Material Slots, which merges submeshes that share a material when baking, so a model split across ten submeshes on the same atlas is drawn as one batch instead of ten. Existing bake settings keep one slot per submesh, so nothing already baked changes under a re-bake.",
+    "tags": [
+      "Unity",
+      "Editor tool"
+    ],
+    "link": "https://github.com/innocentmiau/MiVertexAnimation",
+    "linkLabel": "View on GitHub"
+  },
+  {
     "date": "2026-09-12",
     "type": "release",
     "title": "Componentry 1.0.2",
